@@ -12,3 +12,7 @@ Welcome to the docs wiki!
 <div onclick="alert('Hello world')" id="abc1" data-dream="123123">
     Hello world
 </div>
+
+<p style="color: red">
+asd
+</p>
