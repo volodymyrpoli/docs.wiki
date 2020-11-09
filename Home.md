@@ -9,6 +9,6 @@ Welcome to the docs wiki!
   }
 </style>
 
-<div onclick="alert('Hello world')">
+<div onclick="alert('Hello world')" id="abc1" data-dream="123123">
     Hello world
 </div>
