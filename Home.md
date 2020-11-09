@@ -9,6 +9,6 @@ Welcome to the docs wiki!
   }
 </style>
 
-<div>
+<div onclick="alert('Hello world')">
     Hello world
 </div>
