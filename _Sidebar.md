@@ -1,7 +1,7 @@
 
 <ul>
 <li>
-<details>
+<details open>
     <summary>First item</summary>
 <blockquote>
 <details>
