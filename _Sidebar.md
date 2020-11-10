@@ -2,7 +2,7 @@
 <ul>
 <li>
 <details open>
-    <summary><a href="_Sidebar.md">First item :chart_with_upwards_trend: </a></summary>
+    <summary><a href="_Sidebar">First item :chart_with_upwards_trend: </a></summary>
 <blockquote>
 <details>
     <summary>First item / Second item</summary>
