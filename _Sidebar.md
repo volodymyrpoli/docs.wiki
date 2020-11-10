@@ -1,4 +1,6 @@
 
+<ul>
+<li>
 <details>
     <summary>First item</summary>
 <blockquote>
@@ -15,17 +17,27 @@
 </details>  
 </blockquote>  
 </details>
+    
+</li>
 
-
+<li>
 <details>
     <summary>Second item</summary>
 
 
 </details>
+</li>
 
-
+<li>
 <details>
     <summary>Third item</summary>
 
 
 </details>
+</li>
+
+</ul>
+
+
+
+
