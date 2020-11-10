@@ -2,7 +2,7 @@
 <ul>
 <li>
 <details open>
-    <summary>First item</summary>
+    <summary>First item :chart_with_upwards_trend:</summary>
 <blockquote>
 <details>
     <summary>First item / Second item</summary>
@@ -10,7 +10,7 @@
 <blockquote>
 <details>
     <summary>First item / Second item / Third item</summary>
-
+    
 
 </details>
 </blockquote>
